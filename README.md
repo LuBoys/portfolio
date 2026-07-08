@@ -1,15 +1,8 @@
 # Portfolio - Lucas Ozdemir
 
-Développeur web orienté business, SEO local et automatisation. J'accompagne des entreprises dans la création de sites visibles, rapides à comprendre et utiles commercialement : prise de rendez-vous, demandes de devis, réservation, vente en ligne et acquisition organique.
+Ce portfolio présente une sélection de projets que j'ai réalisés en agence. Les projets sont classés par type de site afin de montrer clairement le contexte, le problème rencontré, la solution mise en place, les résultats disponibles et le lien vers le site.
 
-Ce portfolio présente une sélection de projets réalisés en agence. Il ne couvre pas tout mon travail : j'ai aussi participé à des projets internes plus techniques pour des entreprises, notamment des outils d'automatisation, des workflows métier et des interfaces sur mesure non publics.
-
-## Ce que je sais livrer
-
-- Sites vitrines clairs, responsive et optimisés pour la recherche locale.
-- Sites vitrines avancés avec parcours de conversion, réservation, contenu structuré et SEO.
-- Sites e-commerce avec catalogue, fiches produits, tunnel d'achat et logique de conversion.
-- Outils internes, automatisations et interfaces métier pour gagner du temps sur des opérations répétitives.
+Cette sélection ne représente pas l'ensemble de mon travail. J'ai aussi participé à d'autres projets plus techniques pour des entreprises, notamment des outils internes, des automatisations, des workflows métier et des interfaces sur mesure qui ne sont pas affichables publiquement.
 
 ## Sites vitrines
 
