@@ -1,8 +1,10 @@
 # Portfolio - Lucas Ozdemir
 
-Ce portfolio présente une sélection de projets que j'ai réalisés en agence. Les projets sont classés par type de site afin de montrer clairement le contexte, le problème rencontré, la solution mise en place, les résultats disponibles et le lien vers le site.
+Ce portfolio présente une sélection de projets que j'ai réalisés. Les projets sont classés par type de site afin de montrer clairement le contexte, le problème rencontré, la solution mise en place, les résultats disponibles et le lien vers le site.
 
 Cette sélection ne représente pas l'ensemble de mon travail. J'ai aussi participé à d'autres projets plus techniques pour des entreprises, notamment des outils internes, des automatisations, des workflows métier et des interfaces sur mesure qui ne sont pas affichables publiquement.
+
+---
 
 ## Sites vitrines
 
@@ -38,13 +40,13 @@ Cette sélection ne représente pas l'ensemble de mon travail. J'ai aussi partic
 
 ![Le Novoli](assets/le-novoli.png)
 
-**Lien :** [agence-balrog.fr](https://agence-balrog.fr/)
+**Lien :** [restaurant-novoli-mervillefranceville.fr](https://restaurant-novoli-mervillefranceville.fr/)
 
 **Contexte :** restaurant italien avec un enjeu fort de visibilité locale sur Google et de transformation des recherches en visites/réservations.
 
 **Problème :** le restaurant était autour de la position 8 sur Google, ce qui limitait fortement la visibilité sur les recherches locales concurrentielles.
 
-**Solution :** refonte SEO orientée intention locale : contenus mieux structures, pages plus lisibles, optimisation des signaux de confiance et mise en avant des actions utiles pour le client.
+**Solution :** refonte SEO orientée intention locale : contenus mieux structurés, pages plus lisibles, optimisation des signaux de confiance et mise en avant des actions utiles pour le client.
 
 **Impact :** passage d'une position moyenne 8 à une position moyenne 4 sur Google, avec environ 1 000 clics générés sur les 3 derniers mois.
 
@@ -61,6 +63,8 @@ Cette sélection ne représente pas l'ensemble de mon travail. J'ai aussi partic
 **Solution :** site vitrine structuré par univers de prestations, avec un contenu éditorial rassurant, des CTA de contact/réservation et un positionnement SEO local.
 
 **Impact :** meilleure valorisation de l'expertise, navigation plus simple pour les clientes et présence web cohérente avec le niveau de service de l'institut.
+
+---
 
 ## Sites vitrines avancés
 
@@ -92,6 +96,8 @@ Cette sélection ne représente pas l'ensemble de mon travail. J'ai aussi partic
 
 **Impact :** compréhension plus rapide du concept, meilleure projection des visiteurs dans l'expérience et base digitale adaptée à une activité à fort potentiel de réservation.
 
+---
+
 ## Sites e-commerce
 
 ### Asena
@@ -122,19 +128,7 @@ Cette sélection ne représente pas l'ensemble de mon travail. J'ai aussi partic
 
 **Impact :** image plus professionnelle, meilleure centralisation des informations et canal de vente direct pour la communauté.
 
-### Formation Autrement Belle
-
-![Formation Autrement Belle](assets/formation-autrement-belle.svg)
-
-**Lien :** [formation-autrement-belle.fr](https://formation-autrement-belle.fr/)
-
-**Contexte :** centre de formation beauté/esthétique avec un catalogue large : visage, corps, dentaire, cils, sourcils et capillaire.
-
-**Problème :** le catalogue devait être organisé pour aider les visiteurs à trouver rapidement la bonne formation, comprendre le contenu et passer à l'achat ou à la prise de contact.
-
-**Solution :** structure e-commerce avec catégories de formations, fiches détaillées, contenus orientés conversion et parcours clair entre information, confiance et action.
-
-**Impact :** catalogue plus lisible, meilleure mise en valeur des formations et base solide pour développer l'acquisition SEO autour des recherches de formation esthétique.
+---
 
 ## Projets internes et automatisation
 
