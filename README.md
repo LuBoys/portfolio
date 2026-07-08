@@ -56,13 +56,13 @@ Cette sélection ne représente pas l'ensemble de mon travail. J'ai aussi partic
 
 **Lien :** [institut-autrement-belle.fr](https://institut-autrement-belle.fr/)
 
-**Contexte :** institut de beauté à Buxerolles avec plus de 20 ans d'expérience, proposant soins visage, head spa japonais, beauté du regard, soins corps et formation.
+**Contexte :** institut de beauté à Buxerolles qui venait de s'installer et ne disposait pas encore de site web.
 
-**Problème :** l'institut avait besoin de séparer clairement ses expertises, rassurer sur la qualité des soins et renforcer sa présence locale autour de Poitiers/Buxerolles.
+**Problème :** l'institut devait construire rapidement une présence en ligne crédible, rassurer les nouvelles clientes et gagner en visibilité sur le mot-clé local choisi.
 
-**Solution :** site vitrine structuré par univers de prestations, avec un contenu éditorial rassurant, des CTA de contact/réservation et un positionnement SEO local.
+**Solution :** création d'un site vitrine structuré par univers de prestations, avec un contenu éditorial rassurant, des CTA de contact/réservation et une optimisation SEO locale.
 
-**Impact :** meilleure valorisation de l'expertise, navigation plus simple pour les clientes et présence web cohérente avec le niveau de service de l'institut.
+**Impact :** montée en 5e position sur le mot-clé choisi, environ 400 visites après 3 mois et une augmentation de 35 % de la clientèle.
 
 ---
 
@@ -80,7 +80,21 @@ Cette sélection ne représente pas l'ensemble de mon travail. J'ai aussi partic
 
 **Solution :** création d'une expérience vitrine avancée, pensée pour le mobile, avec une présentation claire de l'établissement, des contenus orientés recherche locale et des actions visibles.
 
-**Impact :** site plus utile au quotidien, meilleure expérience pour les visiteurs mobiles et support solide pour les campagnes locales.
+**Impact :** montée en 3e position sur Google et plus de 1 500 clics générés après 3 mois de mise en ligne.
+
+### 87th
+
+![87th](assets/87th.png)
+
+**Lien :** [87th.fr](https://87th.fr/)
+
+**Contexte :** groupe de barbershops et salons de coiffure à Limoges, avec plusieurs établissements, une activité de formation barber et des événements communautaires.
+
+**Problème :** il fallait présenter une marque plus large qu'un salon classique : lieux, prestations, formation, univers visuel, actions de réservation et opérations événementielles.
+
+**Solution :** création d'un site vitrine avancé avec parcours par salon, mise en avant des prestations et de la formation, intégration d'une roulette cadeau, page événement/tournoi FC26 et expérience visuelle immersive.
+
+**Impact :** site plus complet et différenciant, capable de centraliser la marque 87th, de valoriser les salons, d'animer la communauté avec les tournois et de générer des interactions grâce à la roulette.
 
 ### Gameside Caen
 
