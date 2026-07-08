@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">Formation Autrement Belle</title>
+  <desc id="desc">Visuel de presentation pour le projet e-commerce Formation Autrement Belle.</desc>
+  <rect width="1440" height="900" fill="#f7f1ec"/>
+  <rect x="92" y="88" width="1256" height="724" rx="28" fill="#fffaf6" stroke="#d8c2b2" stroke-width="2"/>
+  <text x="150" y="185" fill="#4d332a" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700">Formation Autrement Belle</text>
+  <text x="150" y="242" fill="#795548" font-family="Arial, Helvetica, sans-serif" font-size="26">Catalogue de formations esthetiques et parcours d'achat en ligne</text>
+  <rect x="150" y="320" width="338" height="250" rx="18" fill="#ead8cf"/>
+  <rect x="540" y="320" width="338" height="250" rx="18" fill="#dfc5ba"/>
+  <rect x="930" y="320" width="338" height="250" rx="18" fill="#ead8cf"/>
+  <text x="190" y="420" fill="#4d332a" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700">Formations</text>
+  <text x="190" y="470" fill="#6d4c41" font-family="Arial, Helvetica, sans-serif" font-size="22">Visage, corps, cils,</text>
+  <text x="190" y="505" fill="#6d4c41" font-family="Arial, Helvetica, sans-serif" font-size="22">sourcils et capillaire</text>
+  <text x="580" y="420" fill="#4d332a" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700">E-commerce</text>
+  <text x="580" y="470" fill="#6d4c41" font-family="Arial, Helvetica, sans-serif" font-size="22">Fiches produits,</text>
+  <text x="580" y="505" fill="#6d4c41" font-family="Arial, Helvetica, sans-serif" font-size="22">paiement et conversion</text>
+  <text x="970" y="420" fill="#4d332a" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700">SEO</text>
+  <text x="970" y="470" fill="#6d4c41" font-family="Arial, Helvetica, sans-serif" font-size="22">Structure claire pour</text>
+  <text x="970" y="505" fill="#6d4c41" font-family="Arial, Helvetica, sans-serif" font-size="22">recherche locale</text>
+  <rect x="150" y="650" width="360" height="74" rx="37" fill="#4d332a"/>
+  <text x="202" y="697" fill="#fffaf6" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">formation-autrement-belle.fr</text>
+</svg>
